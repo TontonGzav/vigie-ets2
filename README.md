@@ -19,6 +19,7 @@ La notice complète (PDF) est dans le zip.
 - verdict avant lancement : version du jeu, ProMods, TCP, mods incompatibles, dernière session ;
 - archive des profils avant chaque départ, restauration en un clic ;
 - liste de référence des mods par profil, ordre ProMods vérifié ;
+- partage de cette liste avec un ami de convoi : un fichier à exporter, puis à importer dans sa Vigie ;
 - installation des mods hors Steam par glisser-déposer (zip, 7z, rar, archives en plusieurs morceaux) ;
 - suivi des mises à jour : Workshop, ProMods, mods suivis ;
 - branches de Steam, DLC possédés ;
